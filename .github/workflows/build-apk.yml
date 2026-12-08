@@ -17,7 +17,7 @@ jobs:
 
       - name: Extract project ZIP
         run: |
-          unzip -q ./*.zip -d .
+          unzip -q "anbaryar_android_project (1).zip" -d .
           cd anbaryar_android_project
           sed -i '1{/^\\$/d;}' app/src/main/java/com/anbaryar/offline/MainActivity.java
 
