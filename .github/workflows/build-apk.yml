@@ -37,7 +37,7 @@ jobs:
 
       - name: Build APK
         run: |
-          cd anbaryar_android_project
+          cd "$(dirname "$(find . -type f -name gradlew -print -quit)")"
           gradle --no-daemon assembleDebug
 
       - name: Upload APK
